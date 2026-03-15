@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>나의 공간 | 생각과 음악, 소통</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Nanum+Myeongjo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo">나의 공간</a>
+      <nav class="nav">
+        <a href="#thoughts">내 생각</a>
+        <a href="#reads">좋은 글</a>
+        <a href="#music">음악</a>
+        <a href="#board">소통 공간</a>
+      </nav>
+      <button class="nav-toggle" aria-label="메뉴 열기">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="hero-tagline">생각을 나누고, 좋은 글을 읽고, 음악을 감상하는</p>
+        <h1>나의 공간에 오신 것을 환영합니다</h1>
+        <p class="hero-desc">이곳에서는 제 생각, 추천 글, 음악 이야기와 함께 방문하신 분들과의 소통 공간을 마련했습니다.</p>
+      </div>
+    </section>
+
+    <section id="thoughts" class="section thoughts-section">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="section-icon">💭</span>
+          내 생각
+        </h2>
+        <p class="section-desc">일상에서 떠오른 생각과 기록을 나눕니다.</p>
+        <div class="cards-grid">
+          <article class="card thought-card">
+            <time datetime="2025-03-10">2025.03.10</time>
+            <h3>작은 것에 감사하기</h3>
+            <p>날씨가 풀리면서 창밖을 스치는 바람만으로도 기분이 좋아진다. 당연한 것들이 결코 당연하지 않다는 걸 요즘 더 느낀다.</p>
+          </article>
+          <article class="card thought-card">
+            <time datetime="2025-03-05">2025.03.05</time>
+            <h3>읽기의 속도</h3>
+            <p>빨리 읽는 것보다 끝까지 읽는 것이 더 어렵다. 한 권을 곁에 두고 천천히 대화하듯 읽는 시간이 참 좋다.</p>
+          </article>
+          <article class="card thought-card">
+            <time datetime="2025-02-28">2025.02.28</time>
+            <h3>고요함의 가치</h3>
+            <p>시끄러운 일상 속에서 잠깐이라도 고요해질 때, 그때 비로소 내가 무엇을 원하는지 스스로에게 물어볼 수 있게 된다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reads" class="section reads-section">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="section-icon">📖</span>
+          좋은 글
+        </h2>
+        <p class="section-desc">마음에 남았던 문장과 글을 소개합니다.</p>
+        <div class="reads-list">
+          <article class="read-item">
+            <blockquote>
+              "우리는 우리가 반복하는 행동의 결과이다. 우수함은 따라서 행동이 아니라 습관이다."
+            </blockquote>
+            <cite>— 아리스토텔레스</cite>
+          </article>
+          <article class="read-item">
+            <blockquote>
+              "오늘 할 수 있는 일을 내일로 미루지 마라. 내일은 오늘과 다른 하루다."
+            </blockquote>
+            <cite>— 한국 속담</cite>
+          </article>
+          <article class="read-item">
+            <blockquote>
+              "책은 침묵하는 스승이다. 묻지 않아도 말하지 않지만, 열면 답을 건넨다."
+            </blockquote>
+            <cite>— 익명</cite>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="music" class="section music-section">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="section-icon">🎵</span>
+          음악 소개 및 감상
+        </h2>
+        <p class="section-desc">요즘 듣는 곡과 감상 한 줄을 나눕니다.</p>
+        <div class="music-grid">
+          <article class="card music-card">
+            <div class="music-cover">♪</div>
+            <h3>추천 곡 1</h3>
+            <p class="music-artist">아티스트명</p>
+            <p class="music-note">고요한 밤에 들으면 마음이 정리되는 곡. 가사 한 줄이 오래 기억에 남는다.</p>
+          </article>
+          <article class="card music-card">
+            <div class="music-cover">♪</div>
+            <h3>추천 곡 2</h3>
+            <p class="music-artist">아티스트명</p>
+            <p class="music-note">출퇴근길에 자주 듣는 곡. 리듬이 좋아 걸음이 가벼워진다.</p>
+          </article>
+          <article class="card music-card">
+            <div class="music-cover">♪</div>
+            <h3>추천 곡 3</h3>
+            <p class="music-artist">아티스트명</p>
+            <p class="music-note">비 오는 날 창밖을 보며 들으면 딱 맞는 분위기.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section board-section">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="section-icon">💬</span>
+          소통 공간
+        </h2>
+        <p class="section-desc">방문하신 분들과 나누는 이야기입니다. 편하게 인사나 생각을 남겨 주세요.</p>
+
+        <div id="board" class="board-container" data-contact-email="your@email.com" data-write-token="change-this-secret-token">
+        <div class="board-write-area">
+          <h3>글쓰기</h3>
+          <form id="board-form" class="board-form">
+            <div class="form-row">
+              <label for="author">이름 (닉네임)</label>
+              <input type="text" id="author" placeholder="닉네임을 입력하세요" required maxlength="20">
+            </div>
+            <div class="form-row">
+              <label for="title">제목</label>
+              <input type="text" id="title" placeholder="제목을 입력하세요" required maxlength="100">
+            </div>
+            <div class="form-row">
+              <label for="content">내용</label>
+              <textarea id="content" rows="5" placeholder="편하게 글을 남겨 주세요." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">글 남기기</button>
+          </form>
+        </div>
+
+        <div class="board-list-area">
+          <h3>방명록 / 게시글</h3>
+          <div id="board-list" class="board-list">
+            <!-- JS로 게시글 목록 렌더링 -->
+            <div class="board-empty" id="board-empty">아직 글이 없습니다. 첫 글을 남겨 보세요!</div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>나의 공간 · 생각과 음악, 소통을 위한 작은 터전</p>
+      <p class="footer-small">© cwc-lab 2026</p>
+    </div>
+  </footer>
+
+  <div id="request-access-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content modal-content--narrow">
+      <button class="modal-close request-access-close" aria-label="닫기">&times;</button>
+      <p class="request-access-message">글쓰기를 하시려면 아래 버튼으로 연락해 주세요. 확인 후 글쓰기 링크를 보내드립니다.</p>
+      <a id="request-access-mailto" href="#" class="btn btn-primary">연락하기</a>
+    </div>
+  </div>
+
+  <div id="post-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="닫기">&times;</button>
+      <article id="post-detail">
+        <h2 id="post-detail-title"></h2>
+        <div class="post-meta">
+          <span id="post-detail-author"></span>
+          <time id="post-detail-date"></time>
+        </div>
+        <div id="post-detail-content" class="post-body"></div>
+      </article>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
